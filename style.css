@@ -120,7 +120,8 @@ footer.strip .credit {
   font-size: 0.75rem;
   color: rgba(255,255,255,0.6);
 }
-footer.strip .logo img { height: 24px; width: auto; display: block; }
+footer.strip .logo img { height: 24px; width: auto; display: block; opacity: 0.85; }
+footer.strip .logo:hover img { opacity: 1; }
 footer.strip .social:hover { color: #fff; }
 
 h2 {
