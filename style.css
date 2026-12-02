@@ -207,6 +207,11 @@ main > h3 { margin-top: 32px; }
 }
 .intro .text:has(.bio-name) { padding-top: 26px; }
 
+.intro .text h4 { font-family: "DM Sans", Helvetica, Arial, sans-serif; font-size: 0.8rem; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); margin: 22px 0 10px; }
+.courses { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; }
+.courses strong { display: block; font-weight: 600; }
+.courses .meta { display: block; color: var(--muted); font-size: 0.9rem; line-height: 1.45; margin-top: 2px; }
+
 main {
   flex: 1;
   width: 100%;
