@@ -187,6 +187,7 @@ main > h3 { margin-top: 32px; }
 .feedback { margin-top: 40px; }
 .feedback p { max-width: 760px; }
 .citation { margin: 0; padding: 4px 0 4px 18px; border-left: 3px solid var(--accent); font-style: italic; max-width: 820px; opacity: 0.92; }
+.citation .cite-by { margin-top: 10px; font-style: normal; font-size: 0.95rem; color: var(--muted); }
 .quotes { list-style: none; padding: 0; margin: 16px 0 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px; }
 .quotes li { border-left: 3px solid var(--accent); padding: 4px 0 4px 14px; font-style: italic; color: var(--ink); opacity: 0.9; }
 
