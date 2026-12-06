@@ -212,7 +212,7 @@ main > h3 { margin-top: 32px; }
 .courses strong { display: block; font-weight: 600; }
 /* Teaching page: course list spans from the top to the bottom of the photo (caption sits below) */
 @media (min-width: 701px) {
-  .intro.teaching { display: grid; grid-template-columns: max-content 1fr; gap: 10px 40px; align-items: stretch; margin-top: 48px; }
+  .intro.teaching { display: grid; grid-template-columns: max-content 1fr; gap: 10px 32px; align-items: stretch; margin-top: 48px; }
   .intro.teaching .award { display: contents; }
   /* photo takes the width of the award line */
   .intro.teaching .award img { grid-column: 1; grid-row: 1; margin-top: 0; width: 0; min-width: 100%; }
