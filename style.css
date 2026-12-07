@@ -358,4 +358,16 @@ html:not([data-theme="dark"]) .cv-pages img { box-shadow: 0 1px 6px rgba(0,0,0,0
 
 /* Bio: background paragraph below photo and intro, full width */
 .bio-more { font-size: 1.1rem; margin: 28px 0 0; }
+.bio-more + .bio-more { margin-top: 14px; }
 @media (max-width: 700px) { .bio-more { font-size: 1.05rem; margin-top: 16px; } }
+
+/* Bio (desktop): last line of the text ends level with the bottom of the photo */
+@media (min-width: 701px) {
+  .intro.bio { align-items: stretch; }
+  .intro.bio img { align-self: stretch; height: auto; min-height: 375px; object-fit: cover; }
+  .intro.bio .text { display: flex; flex-direction: column; }
+  .intro.bio .text p:last-child { margin-top: auto; margin-bottom: 0; }
+}
+
+/* Bio: "Fields" and "Advisors" as small labels, like the course headings */
+.intro .text .label { display: block; font-family: "DM Sans", Helvetica, Arial, sans-serif; font-size: 0.8rem; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); margin-bottom: 2px; }
