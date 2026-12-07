@@ -312,3 +312,50 @@ html:not([data-theme="dark"]) .cv-pages img { box-shadow: 0 1px 6px rgba(0,0,0,0
 @media (max-width: 700px) {
   .theme-toggle { width: 30px; height: 30px; margin-left: 0; }
 }
+
+/* phones: one scrolling page (see mobile.js); menu stays at the top */
+@media (max-width: 700px) {
+  .banner { position: sticky; top: 0; z-index: 10; }
+  .page-part { scroll-margin-top: 100px; }
+  .page-part + .page-part { margin-top: 40px; padding-top: 8px; border-top: 1px solid rgba(128,128,128,0.25); }
+}
+
+/* phones: bigger tap areas for the menu (at least 44px high) */
+@media (max-width: 700px) {
+  .banner { gap: 0; padding: 8px 12px 4px; }
+  .banner nav { gap: 4px; font-size: 1rem; flex-wrap: nowrap; }
+  .banner nav a { padding: 10px 9px; min-height: 44px; display: inline-flex; align-items: center; border-bottom: 0; }
+  .banner nav a.active { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 7px; }
+  .theme-toggle { width: 40px; height: 40px; margin-left: 6px; }
+}
+
+/* phones: award citation directly under the award photo, courses after */
+@media (max-width: 700px) {
+  :has(> .intro.teaching) { display: flex; flex-direction: column; }
+  .intro.teaching { display: contents; }
+  :has(> .intro.teaching) > * { order: 0; }
+  .intro.teaching .award { order: 1; align-self: center; }
+  .intro.teaching + .feedback { order: 2; margin-top: 28px; }
+  .intro.teaching .text { order: 3; padding-top: 32px; }
+}
+
+/* phones: easier reading */
+@media (max-width: 700px) {
+  h2 { font-size: 1.4rem; letter-spacing: 0; margin-top: 28px; margin-bottom: 18px; }
+  .bio-name { font-size: 2rem; }
+  .intro img { width: 260px; }
+  /* award photo and caption use the full width; caption no longer tied to the photo width */
+  .intro.teaching .award { width: 100%; align-self: stretch; }
+  .intro.teaching .award img { width: 100%; }
+  .intro.teaching .award figcaption { margin-top: 10px; }
+  .award .award-name { font-size: 1.1rem; }
+  .award .award-by, .courses .meta, .paper .coauthors, .citation .cite-by { font-size: 0.97rem; }
+  .intro .text { font-size: 1.05rem; }
+  .intro.teaching .text { padding-top: 28px; }
+  .page-part + .page-part { margin-top: 36px; padding-top: 0; }
+  .citation { font-size: 1.02rem; }
+}
+
+/* Bio: background paragraph below photo and intro, full width */
+.bio-more { font-size: 1.1rem; margin: 28px 0 0; }
+@media (max-width: 700px) { .bio-more { font-size: 1.05rem; margin-top: 16px; } }
